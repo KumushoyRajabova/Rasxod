@@ -1,0 +1,127 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(141, 194, 247);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    width: 800px;
+    height: 300px;
+    background-color: white;
+    border-radius: 10px;
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 15px;
+    box-shadow:  0 0 15px rgba(5, 95, 192, 0.5);
+}
+
+
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    /* font-size: 30px; */
+    color: rgb(25, 91, 157);
+    padding-top: 10px;
+}
+
+input, select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    width: 150px;
+}
+
+input:focus, select:focus {
+    border-color: #2b7cff;
+    box-shadow: 0 0 5px rgba(43,124,255,0.5);
+}
+
+button {
+    background-color: #2a77f4;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #1f5fd4;
+}
+
+/* .expense-table{
+    width: 750px;
+    height: 100px;
+    background-color: rgba(219, 218, 218, 0.699);
+    border-radius: 10px;
+    text-align: center;
+    padding-left: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    } */
+
+table{
+    width: 750px;
+    height: 20px;
+    border-collapse: collapse;
+}
+
+thead th{
+    background:#2a77f4;
+    color:white;
+    padding:10px;
+}
+
+thead th:first-child{
+    border-top-left-radius:8px;
+}
+
+thead th:last-child{
+    border-top-right-radius:8px;
+}
+
+select{
+    padding:8px 10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    outline:none;
+    cursor:pointer;
+}
+
+select:focus{
+    border-color:#2b7cff;
+    box-shadow:0 0 5px rgba(43,124,255,0.4);
+}
+
+.filter{
+    /* font-weight:bold; */
+    margin-right:8px;
+    margin-right: 60%;
+}
+
+select{
+    padding:7px 12px;
+    border-radius:8px;
+    border:1px solid #ddd;
+    background:white;
+}
+
+#expense-list{
+    width: 750px;
+    height: 20px;
+    gap: 50px;
+}
+
+
